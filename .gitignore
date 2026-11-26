@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+data/*.csv
+data/*.zip
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.json
+reports/*.png
+*.log
